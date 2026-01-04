@@ -1,0 +1,226 @@
+body{
+    background-color: white;
+}
+.navbar{
+   background-color: rgb(8, 43, 23);
+   display: flex;
+   padding: 0;
+   margin: 0;
+  
+    justify-content: space-between;
+   
+    margin-bottom: 20px;
+    top: 0;
+}
+  .nav-links{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+    padding: 0 20px;
+   color: white;
+   
+   
+}
+  .dropdown{
+    position: relative;
+    border: none;
+    background: transparent;
+    
+    
+}
+.dropdown-btn{
+    cursor: pointer;
+    border: none;
+    font-size: 16px;
+   background: transparent;
+   color: white;
+
+
+}
+ .dropdown-menu{
+    position: absolute;
+    list-style: none;
+    border: none;
+    background: rgb(35, 51, 35);
+    top: 100%;
+    left:0;
+   padding:10px 0;
+   display: none;
+  
+}
+.dropdown-menu li{
+    padding: 2px 6px;
+    text-decoration: none;
+    display: block;
+   
+}
+ .dropdown-menu li button{
+list-style: none;
+border:none;
+background: transparent;
+cursor: pointer;
+width: 100%;
+text-align:left;
+color: white;
+}
+li button {
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+.logo {
+   font-size: 14px;
+   font-weight: bold;
+   color: rgb(155, 208, 155);
+    text-shadow: 0px 2px 5px white;
+
+}
+
+.cart{
+    background-color:transparent;
+}
+.cart span{
+    position: relative;
+    top: -20px;
+    color: red;
+}
+.dropdown.open .dropdown-menu {
+  display: block;
+}
+
+.showcase .product{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 100px;
+    
+
+}
+.showcase .product .card{
+    border: 1px solid rgb(200, 200, 200);
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    margin: 10px;
+    padding: 10px;
+    width: 200px;
+    text-align: center;
+}
+.showcase .product  img{
+    width: 76%;
+    height: auto;
+    border-radius: 5px;
+}
+.cart-panel{
+    position:fixed;
+    top:0;
+    right: -350px;
+    width:350px;
+    height: 100vh;
+    background: #fff;
+    box-shadow: -4px 0 10px rgba(0,0,0,0.1);
+    transition: right 0.3s ease;
+    z-index: 1000;
+}
+.cart-panel.open{
+    right:0;
+}
+.cart-panel h3{
+    margin-bottom: 20px;;
+}
+.cart-footer{
+    margin-top:20px;
+    font-weight: bold;
+    ;
+}
+.empty-cart {
+  color: #777;
+}
+.add{
+    border: none;
+    background:transparent ;
+    background-color: rgb(186, 210, 186);
+    border-radius: 10px;
+    padding: 10px;
+   font-size: 14px;
+   margin-bottom: 20px;;
+}
+.control button{
+    
+border: none;
+background: transparent;
+background-color: rgb(186, 210, 186);
+    border-radius: 10px; 
+    align-items: center;
+    margin-left: 12px;
+    padding: 7px;
+
+}
+
+.checkout-btn{
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  border: none;
+  cursor: pointer;
+}
+
+.checkout-modal{
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  
+}
+
+.checkout-modal.open{
+  display: flex;
+}
+
+.checkout-box{
+  background: rgb(188, 193, 189);
+  width: min(500px, 92%);
+  padding: 30px;
+  border-radius: 12px;
+  position: relative;
+}
+
+.close-checkout{
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+#checkoutForm{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+  border-radius: 20px;
+}
+
+#checkoutForm input{
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+}
+
+.place-order-btn{
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}

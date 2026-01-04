@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>WellCare</title>
+        <link  rel="stylesheet" href="style.css">
+
+    </head>
+    <body>
+        <nav class="navbar">
+
+            <div class="logo">
+                <h1>WellCare</h1>
+            </div>
+            
+                   <ul class="nav-links">
+                    <li class="dropdown">
+                        <button class="dropdown-btn">
+                            Products Category
+                        </button>
+                    
+                <ul class="dropdown-menu">
+                <li> <button  data-category="Vitamins"> Vitamins</button></li>
+                <li> <button data-category="Minerals">Minerals</button></li>
+                <li> <button data-category="Supplements">Supplements</button></li>
+                 </ul>
+                 </li>
+            
+            
+             <li  id="Cart" class="cart">
+           <button> <img src="images/iconnn.png"></button>
+            <span id="cartCount">0</span>
+            </li>
+            </ul>
+         </nav>
+
+
+         <main class="showcase">
+            <section class="product">
+             
+                <div class="product-image">
+                    <img id="prodImg" src= "images/VitaminC.jpg" alt="Product Image">
+                </div>
+               <div class="product-info">
+                    <p class="tag" id="prodCategory"></p>
+                    <h1 id="prodname">Vitamin C</h1>
+                    <p id="prodDesc">Daily immune support.</p>
+                    <h2 id="prodPrice">12Euro</h2>
+
+                    <button id="AddToCartBtn" class="add">Add To Cart</button>
+
+                    <div class="control">
+
+                        <button id="prevBtn"> ← </button>
+                        <button id="nextBtn"> →</button>
+                    </div>
+                </div>
+
+            </section>
+         
+
+         </main>
+
+       <div id="cartPanel" class="cart-panel">
+        <button id="closeCart">✕</button>
+
+        <h2>Your Cart</h2>
+        <div id="CartItems" class="cart-items">
+            <p class="empty-cart">Your Cart is empty</p>
+        </div>
+       
+
+        <div class="cart-footer">
+             <p>Total: <span id="cartTotal">€0</span></p>
+  </div>
+        <button id="checkoutBtn" class="checkout-btn">Checkout</button>
+
+<div id="checkoutModal" class="checkout-modal">
+  <div class="checkout-box">
+    <button id="closeCheckout" class="close-checkout">✕</button>
+
+    <h3>Checkout</h3>
+
+    <form id="checkoutForm">
+      <label>
+        Full Name
+        <input id="fullName" type="text" required>
+      </label>
+
+      <label>
+        Phone
+        <input id="phone" type="tel" required>
+      </label>
+
+      <label>
+        Address
+        <input id="address" type="text" required>
+      </label>
+
+      <p class="order-summary">
+        Total: <strong id="checkoutTotal">€0</strong>
+      </p>
+
+      <button type="submit" class="place-order-btn">Place Order</button>
+    </form>
+  </div>
+</div>
+       </div>
+       
+
+
+<script src="script.js">
+
+</script>
+
+    </body>
+</html>
